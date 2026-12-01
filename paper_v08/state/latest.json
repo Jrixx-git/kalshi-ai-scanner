@@ -1245,10 +1245,10 @@
     "games": 169,
     "matched_signals": 0,
     "rejected": 0,
-    "snapshot": "8f4a3955e82333eacaebfdd22ca75074627dbd59f74e94cf46e3e943c024ae08"
+    "snapshot": "34c2891077685918d9afa422b089ee2236d7a63ce5c0ed71c263f0c7ef5aadfd"
   },
   "fee_capture_errors": {},
-  "generated_at": "2026-11-29T22:41:38.919187+00:00",
+  "generated_at": "2026-12-01T06:54:01.484668+00:00",
   "markets": 74,
   "max_realized_drawdown": "9.2500",
   "open_cost": "0",
@@ -1262,7 +1262,7 @@
     "settled": 0
   },
   "settled_trades": 93,
-  "snapshot": "paper_v08/state/snapshots/33fd57a2077ce56d108f340bf2ede1006cfdcafcea055d7e974a2ee06271b9b0.json",
+  "snapshot": "paper_v08/state/snapshots/d2694a6d0cd8cc18413d4e5670c38848288a4d175a00df9d0eea4737b0f00d90.json",
   "target_collection_errors": 0,
-  "target_snapshot": "paper_v08/state/snapshots/8f4a3955e82333eacaebfdd22ca75074627dbd59f74e94cf46e3e943c024ae08.json"
+  "target_snapshot": "paper_v08/state/snapshots/34c2891077685918d9afa422b089ee2236d7a63ce5c0ed71c263f0c7ef5aadfd.json"
 }
