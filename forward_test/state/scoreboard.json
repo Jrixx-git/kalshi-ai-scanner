@@ -2408,7 +2408,7 @@
     "21718141": "2026-11-19T23:06:18.240807+00:00",
     "21718142": "2026-11-19T23:06:31.365892+00:00"
   },
-  "result_snapshot_sha256": "18b555b7e22f95e0259712b16722e0443171fa7fc3a490ec5698b1dae51b6abb",
+  "result_snapshot_sha256": "0ffe1fde5966ada92594ab783b73fbe1edb94013200a3f95aa196d0985b80a4c",
   "retrieval": {
     "attempted_ids": [
       "21718091",
@@ -2532,7 +2532,7 @@
     "log_loss": 0.6101995104516509,
     "partial_refresh": true,
     "predicted": 169,
-    "retrieved_at": "2026-12-03T18:22:11.124439+00:00",
+    "retrieved_at": "2026-12-04T23:27:04.487154+00:00",
     "scored": 165,
     "statuses": {
       "final": 165,
