@@ -1,0 +1,11 @@
+{
+  "completed_at": "2026-12-24T21:18:43.964382+00:00",
+  "errors": {},
+  "live_trading": false,
+  "markets": [],
+  "orderbooks": {},
+  "schema": "nba-kalshi-capture-v1",
+  "series": "KXNBAGAME",
+  "source": "https://external-api.kalshi.com/trade-api/v2",
+  "started_at": "2026-12-24T21:18:43.855560+00:00"
+}
