@@ -559,7 +559,7 @@
       "signal_id": "nba-game:21718146"
     }
   ],
-  "books": 68,
+  "books": 76,
   "cash": "4990.7500",
   "collection_errors": 0,
   "entries": {
@@ -1245,11 +1245,11 @@
     "games": 169,
     "matched_signals": 0,
     "rejected": 0,
-    "snapshot": "d3a4a242409a0b6325455593cf4909b9f98dc1e55ccdf11cffdea620bae464f6"
+    "snapshot": "8d7edd28ab0774b0d126adcb7c8f95397ba5238b3cb2d1b883b496c7ed1110e4"
   },
   "fee_capture_errors": {},
-  "generated_at": "2026-12-29T00:37:56.804292+00:00",
-  "markets": 68,
+  "generated_at": "2026-12-29T22:14:21.933148+00:00",
+  "markets": 76,
   "max_realized_drawdown": "9.2500",
   "open_cost": "0",
   "open_positions": [],
@@ -1262,7 +1262,7 @@
     "settled": 0
   },
   "settled_trades": 93,
-  "snapshot": "paper_v08/state/snapshots/33031acbdea01e921e517ba67fe74ad990177b22c71a21df28c478b904ea81d7.json",
+  "snapshot": "paper_v08/state/snapshots/6ad56600c264856c392d411e0091dd6d71c0a3bd9adc51e0b3eb7ae44cd52bca.json",
   "target_collection_errors": 0,
-  "target_snapshot": "paper_v08/state/snapshots/d3a4a242409a0b6325455593cf4909b9f98dc1e55ccdf11cffdea620bae464f6.json"
+  "target_snapshot": "paper_v08/state/snapshots/8d7edd28ab0774b0d126adcb7c8f95397ba5238b3cb2d1b883b496c7ed1110e4.json"
 }
