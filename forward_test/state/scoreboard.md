@@ -2,7 +2,7 @@
 
 RESEARCH_ONLY_NO_TRADING
 
-Results checked: 2026-12-29T22:25:22.922928+00:00
+Results checked: 2026-12-30T22:17:30.425330+00:00
 
 Refresh: 51 requests; 118 reused; 0 deferred; 51 errors. Cached source timestamps are retained.
 
